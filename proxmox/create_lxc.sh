@@ -1,6 +1,4 @@
 #!/bin/bash
-# FIXME: Can I make this generic for debian and devuan?
-# The awk command keeps messing up on variables
 
 set -e
 
